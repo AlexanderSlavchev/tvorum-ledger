@@ -61,8 +61,6 @@ Three things were added so the module builds on its own:
 - The tests were rewritten. In the platform these scenarios run through the real booking and payment flows over HTTP; here a few lines of test code play the payment module.
 - `ArchitectureRulesTest` is the subset of the platform's rules that applies to this module.
 
-The platform is developed with AI assistance (Claude Code). I decide the design, review the code and answer for it.
-
 ## Licence
 
 Published for reading and review. All rights reserved.
